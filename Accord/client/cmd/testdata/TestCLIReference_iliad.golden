@@ -1,0 +1,17 @@
+Story is a consensus client implementation for the Story L1 blockchain
+
+Usage:
+  story [command]
+
+Available Commands:
+  completion  Generate the autocompletion script for the specified shell
+  help        Help about any command
+  init        Initializes required story files and directories
+  run         Runs the story consensus client
+  validator   Commands for validator operations
+  version     Print the version information of this binary
+
+Flags:
+  -h, --help   help for story
+
+Use "story [command] --help" for more information about a command.
